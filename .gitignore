@@ -46,3 +46,10 @@ Thumbs.db
 .idea/
 .vscode/
 *.swp
+
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+*.sqlite-journal
+logs/
+out/
